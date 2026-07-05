@@ -1,0 +1,15 @@
+{
+  "sessionId": "aa27f19b-ce2b-4dbf-9e5d-27caa7cb8296",
+  "visitorId": "9f74e0b7-a33f-4d53-8afc-7a46c0bf000d",
+  "timestamp": "2024-11-26T06:02:32.957Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-8wqnnhw2--5173--88b6dd69.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[],\"removes\":[{\"parentId\":29,\"id\":30}],\"adds\":[]},\"timestamp\":1732600948164}",
+    "{\"type\":3,\"data\":{\"source\":3,\"id\":1,\"x\":0,\"y\":0},\"timestamp\":1732600948165}",
+    "{\"type\":3,\"data\":{\"source\":1,\"positions\":[{\"x\":398,\"y\":222,\"id\":3,\"timeOffset\":0}]},\"timestamp\":1732600948931}",
+    "{\"type\":3,\"data\":{\"source\":1,\"positions\":[{\"x\":200,\"y\":69,\"id\":3,\"timeOffset\":-454}]},\"timestamp\":1732600949437}"
+  ],
+  "recordedAt": "2024-11-26T06-02-32-957Z"
+}

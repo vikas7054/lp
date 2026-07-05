@@ -1,0 +1,362 @@
+{
+  "sessionId": "cb1d83a1-17b8-430f-8cab-f3698c6e0bb1",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:34:09.193Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 563,
+            "attributes": {
+              "style": {
+                "left": "214px",
+                "top": "190px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849081
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 669,
+            "attributes": {
+              "class": "flex-1"
+            }
+          },
+          {
+            "id": 670,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8"
+            }
+          },
+          {
+            "id": 678,
+            "attributes": {
+              "class": "w-full flex items-center space-x-2 px-4 py-2 rounded-lg transition-colors hover:bg-gray-800 :hover"
+            }
+          },
+          {
+            "id": 674,
+            "attributes": {
+              "class": "space-y-2 :hover"
+            }
+          },
+          {
+            "id": 673,
+            "attributes": {
+              "class": "w-64 bg-gray-900 text-white p-4 :hover"
+            }
+          },
+          {
+            "id": 668,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 645,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 614,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 613,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 900,
+            "attributes": {
+              "stroke-dasharray": "650.0740560008896px 71.78782144051661px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849081
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 577,
+            "attributes": {
+              "style": {
+                "width": "22.4972%"
+              }
+            }
+          },
+          {
+            "id": 573,
+            "attributes": {
+              "style": {
+                "left": "22.4972%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849081
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 654,
+            "y": 431,
+            "id": 560,
+            "timeOffset": -479
+          },
+          {
+            "x": 651,
+            "y": 450,
+            "id": 560,
+            "timeOffset": -391
+          },
+          {
+            "x": 649,
+            "y": 452,
+            "id": 560,
+            "timeOffset": -326
+          },
+          {
+            "x": 648,
+            "y": 454,
+            "id": 560,
+            "timeOffset": -261
+          },
+          {
+            "x": 642,
+            "y": 454,
+            "id": 560,
+            "timeOffset": -187
+          },
+          {
+            "x": 634,
+            "y": 451,
+            "id": 560,
+            "timeOffset": -114
+          },
+          {
+            "x": 629,
+            "y": 447,
+            "id": 560,
+            "timeOffset": -18
+          }
+        ]
+      },
+      "timestamp": 1783236849099
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 900,
+            "attributes": {
+              "stroke-dasharray": "660.0621284196442px 61.79974902176207px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849113
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 577,
+            "attributes": {
+              "style": {
+                "width": "22.9252%"
+              }
+            }
+          },
+          {
+            "id": 573,
+            "attributes": {
+              "style": {
+                "left": "22.9252%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849113
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 563,
+            "attributes": {
+              "style": {
+                "left": "152px",
+                "top": "152px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849145
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 678,
+            "attributes": {
+              "class": "w-full flex items-center space-x-2 px-4 py-2 rounded-lg transition-colors hover:bg-gray-800"
+            }
+          },
+          {
+            "id": 679,
+            "attributes": {
+              "class": "w-full flex items-center space-x-2 px-4 py-2 rounded-lg transition-colors hover:bg-gray-800 :hover"
+            }
+          },
+          {
+            "id": 674,
+            "attributes": {
+              "class": "space-y-2 :hover"
+            }
+          },
+          {
+            "id": 673,
+            "attributes": {
+              "class": "w-64 bg-gray-900 text-white p-4 :hover"
+            }
+          },
+          {
+            "id": 668,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 645,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 614,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 613,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 900,
+            "attributes": {
+              "stroke-dasharray": "669.1699060823659px 52.691971359040394px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849145
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 577,
+            "attributes": {
+              "style": {
+                "width": "23.3522%"
+              }
+            }
+          },
+          {
+            "id": 573,
+            "attributes": {
+              "style": {
+                "left": "23.3522%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849145
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 900,
+            "attributes": {
+              "stroke-dasharray": "676.2689164456125px 45.59296099579376px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236849177
+    }
+  ],
+  "recordedAt": "2026-07-05T07-34-09-193Z"
+}

@@ -1,0 +1,206 @@
+{
+  "sessionId": "cb1d83a1-17b8-430f-8cab-f3698c6e0bb1",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:34:04.933Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "402.26944479808185px 333.7895761980119px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": [
+          {
+            "parentId": 300,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "id": 419
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236844612
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "429.7616102795214px 306.29741071657236px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844644
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "456.4010198414303px 279.65800115466345px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844677
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "482.89758131168253px 253.16143968441122px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844708
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "504.7687853298463px 231.29023566624744px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844740
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "532.559158808713px 203.4998621873807px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844782
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "551.4225291554084px 184.63649184068538px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844813
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "570.7427516359426px 165.31626936015118px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844848
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "590.6723446093458px 145.38667638674792px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844886
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 289,
+            "attributes": {
+              "stroke-dasharray": "605.9787718818413px 130.0802491142524px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236844918
+    }
+  ],
+  "recordedAt": "2026-07-05T07-34-04-933Z"
+}

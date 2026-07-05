@@ -1,0 +1,356 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:22.613Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "46.6661%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "46.6661%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562454
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 3123,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 93.1079px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562493
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "47.0785%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "47.0785%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562493
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 764,
+            "y": 455,
+            "id": 2866,
+            "timeOffset": -402
+          },
+          {
+            "x": 755,
+            "y": 452,
+            "id": 2866,
+            "timeOffset": -338
+          },
+          {
+            "x": 746,
+            "y": 440,
+            "id": 2866,
+            "timeOffset": -210
+          },
+          {
+            "x": 732,
+            "y": 429,
+            "id": 2866,
+            "timeOffset": -145
+          },
+          {
+            "x": 720,
+            "y": 423,
+            "id": 2866,
+            "timeOffset": -72
+          }
+        ]
+      },
+      "timestamp": 1783236562524
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2869,
+            "attributes": {
+              "style": {
+                "left": "935px",
+                "top": "386px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562533
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 3320,
+            "attributes": {
+              "class": "recharts-rectangle :hover"
+            }
+          },
+          {
+            "id": 3319,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangle :hover"
+            }
+          },
+          {
+            "id": 3268,
+            "attributes": {
+              "class": "recharts-layer :hover"
+            }
+          },
+          {
+            "id": 3267,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangles :hover"
+            }
+          },
+          {
+            "id": 3208,
+            "attributes": {
+              "class": "recharts-layer recharts-bar :hover"
+            }
+          },
+          {
+            "id": 3207,
+            "attributes": {
+              "class": "recharts-surface :hover"
+            }
+          },
+          {
+            "id": 3122,
+            "attributes": {
+              "class": "recharts-wrapper :hover"
+            }
+          },
+          {
+            "id": 3039,
+            "attributes": {
+              "class": "recharts-responsive-container :hover"
+            }
+          },
+          {
+            "id": 3028,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 3015,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 2973,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 2972,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 2971,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 2944,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 2942,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 2917,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 3123,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 96.1118px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562533
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "47.4925%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "47.4925%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562533
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "47.8301%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "47.8301%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562565
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 1,
+        "id": 3320
+      },
+      "timestamp": 1783236562597
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "48.1596%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "48.1596%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236562597
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-22-613Z"
+}

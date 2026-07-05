@@ -1,0 +1,295 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:34.492Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6127,
+            "attributes": {
+              "style": {
+                "left": "614px",
+                "top": "209px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574313
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6234,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 6233,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 6232,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 6209,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6178,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6177,
+            "attributes": {
+              "class": ":hover"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574313
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [
+          {
+            "id": 6136,
+            "value": "00:02"
+          }
+        ],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "20.9214%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "20.9214%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574313
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "21.2791%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "21.2791%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574348
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "21.6223%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "21.6223%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574381
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6046,
+            "attributes": {
+              "class": "flex items-center gap-4 :hover"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574404
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "21.864%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "21.864%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574405
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "22.2394%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "22.2394%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574441
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6049,
+            "attributes": {
+              "class": "lucide lucide-globe h-6 w-6 text-indigo-600 :hover"
+            }
+          },
+          {
+            "id": 6048,
+            "attributes": {
+              "class": "p-3 bg-indigo-100 rounded-lg :hover"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574477
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "22.6083%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "22.6083%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236574477
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-34-492Z"
+}

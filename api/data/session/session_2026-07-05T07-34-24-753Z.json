@@ -1,0 +1,282 @@
+{
+  "sessionId": "cb1d83a1-17b8-430f-8cab-f3698c6e0bb1",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:34:24.753Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1044,
+            "attributes": {
+              "style": {
+                "width": "0.48754%"
+              }
+            }
+          },
+          {
+            "id": 1040,
+            "attributes": {
+              "style": {
+                "left": "0.48754%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864603
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1361,
+            "attributes": {
+              "stroke-dasharray": "522.4411791375155px 30.61747564764073px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864634
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1044,
+            "attributes": {
+              "style": {
+                "width": "0.499058%"
+              }
+            }
+          },
+          {
+            "id": 1040,
+            "attributes": {
+              "style": {
+                "left": "0.499058%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864634
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1030,
+            "attributes": {
+              "style": {
+                "left": "574px",
+                "top": "242px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864666
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1193,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 1179,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 1137,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 1136,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 1135,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 1112,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 1081,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 1080,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 1361,
+            "attributes": {
+              "stroke-dasharray": "527.7156805965873px 25.342974188568974px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864666
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1044,
+            "attributes": {
+              "style": {
+                "width": "0.510777%"
+              }
+            }
+          },
+          {
+            "id": 1040,
+            "attributes": {
+              "style": {
+                "left": "0.510777%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864666
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1361,
+            "attributes": {
+              "stroke-dasharray": "531.9023235927771px 21.156331192379184px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864706
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1044,
+            "attributes": {
+              "style": {
+                "width": "0.525262%"
+              }
+            }
+          },
+          {
+            "id": 1040,
+            "attributes": {
+              "style": {
+                "left": "0.525262%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864706
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 380,
+            "y": 291,
+            "id": 477,
+            "timeOffset": 0
+          }
+        ]
+      },
+      "timestamp": 1783236864738
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1030,
+            "attributes": {
+              "style": {
+                "left": "615px",
+                "top": "220px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864739
+    }
+  ],
+  "recordedAt": "2026-07-05T07-34-24-753Z"
+}

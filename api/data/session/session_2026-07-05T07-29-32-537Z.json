@@ -1,0 +1,4595 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:32.537Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "0.517959%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "0.517959%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572341
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "0.848127%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "0.848127%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572369
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [],
+        "removes": [
+          {
+            "parentId": 6234,
+            "id": 6235
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 6234,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "grid grid-cols-1 lg:grid-cols-2 gap-6"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6276
+            }
+          },
+          {
+            "parentId": 6276,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white p-6 rounded-xl shadow-sm col-span-full"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6277
+            }
+          },
+          {
+            "parentId": 6277,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "space-y-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6278
+            }
+          },
+          {
+            "parentId": 6278,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4 p-4 bg-gray-50 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6279
+            }
+          },
+          {
+            "parentId": 6279,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6280
+            }
+          },
+          {
+            "parentId": 6280,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6281
+            }
+          },
+          {
+            "parentId": 6281,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Nov 26, 2024, 11:31:57 AM",
+              "rootId": 6173,
+              "id": 6282
+            }
+          },
+          {
+            "parentId": 6234,
+            "nextId": 6276,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "grid grid-cols-1 md:grid-cols-3 gap-6 mb-8"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6283
+            }
+          },
+          {
+            "parentId": 6283,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white p-6 rounded-xl shadow-sm"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6284
+            }
+          },
+          {
+            "parentId": 6284,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6285
+            }
+          },
+          {
+            "parentId": 6285,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6286
+            }
+          },
+          {
+            "parentId": 6286,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-2xl font-semibold"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6287
+            }
+          },
+          {
+            "parentId": 6287,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "63",
+              "rootId": 6173,
+              "id": 6288
+            }
+          },
+          {
+            "parentId": 6276,
+            "nextId": 6277,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white p-6 rounded-xl shadow-sm"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6289
+            }
+          },
+          {
+            "parentId": 6276,
+            "nextId": 6289,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white p-6 rounded-xl shadow-sm"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6290
+            }
+          },
+          {
+            "parentId": 6290,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-responsive-container",
+                "style": "width: 100%; height: 300px; min-width: 0px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6291
+            }
+          },
+          {
+            "parentId": 6290,
+            "nextId": 6291,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex justify-between items-center mb-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6292
+            }
+          },
+          {
+            "parentId": 6292,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex gap-2"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6293
+            }
+          },
+          {
+            "parentId": 6292,
+            "nextId": 6293,
+            "node": {
+              "type": 2,
+              "tagName": "h2",
+              "attributes": {
+                "class": "text-lg font-semibold"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6294
+            }
+          },
+          {
+            "parentId": 6294,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Events Timeline",
+              "rootId": 6173,
+              "id": 6295
+            }
+          },
+          {
+            "parentId": 6293,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "button",
+              "attributes": {
+                "class": "px-3 py-1 rounded-lg text-sm bg-gray-100 text-gray-600 hover:bg-gray-200"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6296
+            }
+          },
+          {
+            "parentId": 6293,
+            "nextId": 6296,
+            "node": {
+              "type": 2,
+              "tagName": "button",
+              "attributes": {
+                "class": "px-3 py-1 rounded-lg text-sm bg-indigo-600 text-white"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6297
+            }
+          },
+          {
+            "parentId": 6297,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "By Minute",
+              "rootId": 6173,
+              "id": 6298
+            }
+          },
+          {
+            "parentId": 6296,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "By Hour",
+              "rootId": 6173,
+              "id": 6299
+            }
+          },
+          {
+            "parentId": 6289,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-responsive-container",
+                "style": "width: 100%; height: 300px; min-width: 0px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6300
+            }
+          },
+          {
+            "parentId": 6289,
+            "nextId": 6300,
+            "node": {
+              "type": 2,
+              "tagName": "h2",
+              "attributes": {
+                "class": "text-lg font-semibold mb-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6301
+            }
+          },
+          {
+            "parentId": 6301,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Event Types Distribution",
+              "rootId": 6173,
+              "id": 6302
+            }
+          },
+          {
+            "parentId": 6277,
+            "nextId": 6278,
+            "node": {
+              "type": 2,
+              "tagName": "h2",
+              "attributes": {
+                "class": "text-lg font-semibold mb-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6303
+            }
+          },
+          {
+            "parentId": 6303,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Recent Events",
+              "rootId": 6173,
+              "id": 6304
+            }
+          },
+          {
+            "parentId": 6278,
+            "nextId": 6279,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4 p-4 bg-gray-50 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6305
+            }
+          },
+          {
+            "parentId": 6278,
+            "nextId": 6305,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4 p-4 bg-gray-50 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6306
+            }
+          },
+          {
+            "parentId": 6278,
+            "nextId": 6306,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4 p-4 bg-gray-50 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6307
+            }
+          },
+          {
+            "parentId": 6278,
+            "nextId": 6307,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4 p-4 bg-gray-50 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6308
+            }
+          },
+          {
+            "parentId": 6308,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6309
+            }
+          },
+          {
+            "parentId": 6308,
+            "nextId": 6309,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-5 w-5 text-gray-500"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6310
+            }
+          },
+          {
+            "parentId": 6310,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6311
+            }
+          },
+          {
+            "parentId": 6310,
+            "nextId": 6311,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6312
+            }
+          },
+          {
+            "parentId": 6309,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6313
+            }
+          },
+          {
+            "parentId": 6309,
+            "nextId": 6313,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6314
+            }
+          },
+          {
+            "parentId": 6314,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "pageview",
+              "rootId": 6173,
+              "id": 6315
+            }
+          },
+          {
+            "parentId": 6313,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Jul 5, 2026, 12:58:58 PM",
+              "rootId": 6173,
+              "id": 6316
+            }
+          },
+          {
+            "parentId": 6307,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6317
+            }
+          },
+          {
+            "parentId": 6307,
+            "nextId": 6317,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-5 w-5 text-gray-500"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6318
+            }
+          },
+          {
+            "parentId": 6318,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6319
+            }
+          },
+          {
+            "parentId": 6318,
+            "nextId": 6319,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6320
+            }
+          },
+          {
+            "parentId": 6317,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6321
+            }
+          },
+          {
+            "parentId": 6317,
+            "nextId": 6321,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6322
+            }
+          },
+          {
+            "parentId": 6322,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "click",
+              "rootId": 6173,
+              "id": 6323
+            }
+          },
+          {
+            "parentId": 6321,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Nov 26, 2024, 11:32:28 AM",
+              "rootId": 6173,
+              "id": 6324
+            }
+          },
+          {
+            "parentId": 6306,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6325
+            }
+          },
+          {
+            "parentId": 6306,
+            "nextId": 6325,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-5 w-5 text-gray-500"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6326
+            }
+          },
+          {
+            "parentId": 6326,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6327
+            }
+          },
+          {
+            "parentId": 6326,
+            "nextId": 6327,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6328
+            }
+          },
+          {
+            "parentId": 6325,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6329
+            }
+          },
+          {
+            "parentId": 6325,
+            "nextId": 6329,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6330
+            }
+          },
+          {
+            "parentId": 6330,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "click",
+              "rootId": 6173,
+              "id": 6331
+            }
+          },
+          {
+            "parentId": 6329,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Nov 26, 2024, 11:32:23 AM",
+              "rootId": 6173,
+              "id": 6332
+            }
+          },
+          {
+            "parentId": 6305,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6333
+            }
+          },
+          {
+            "parentId": 6305,
+            "nextId": 6333,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-5 w-5 text-gray-500"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6334
+            }
+          },
+          {
+            "parentId": 6334,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6335
+            }
+          },
+          {
+            "parentId": 6334,
+            "nextId": 6335,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6336
+            }
+          },
+          {
+            "parentId": 6333,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6337
+            }
+          },
+          {
+            "parentId": 6333,
+            "nextId": 6337,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6338
+            }
+          },
+          {
+            "parentId": 6338,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "click",
+              "rootId": 6173,
+              "id": 6339
+            }
+          },
+          {
+            "parentId": 6337,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Nov 26, 2024, 11:32:16 AM",
+              "rootId": 6173,
+              "id": 6340
+            }
+          },
+          {
+            "parentId": 6279,
+            "nextId": 6280,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-5 w-5 text-gray-500"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6341
+            }
+          },
+          {
+            "parentId": 6341,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6342
+            }
+          },
+          {
+            "parentId": 6341,
+            "nextId": 6342,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6343
+            }
+          },
+          {
+            "parentId": 6280,
+            "nextId": 6281,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6344
+            }
+          },
+          {
+            "parentId": 6344,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "click",
+              "rootId": 6173,
+              "id": 6345
+            }
+          },
+          {
+            "parentId": 6283,
+            "nextId": 6284,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white p-6 rounded-xl shadow-sm"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6346
+            }
+          },
+          {
+            "parentId": 6283,
+            "nextId": 6346,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white p-6 rounded-xl shadow-sm"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6347
+            }
+          },
+          {
+            "parentId": 6347,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6348
+            }
+          },
+          {
+            "parentId": 6348,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6349
+            }
+          },
+          {
+            "parentId": 6348,
+            "nextId": 6349,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "p-3 bg-indigo-100 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6350
+            }
+          },
+          {
+            "parentId": 6350,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-globe h-6 w-6 text-indigo-600"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6351
+            }
+          },
+          {
+            "parentId": 6351,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M2 12h20"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6352
+            }
+          },
+          {
+            "parentId": 6351,
+            "nextId": 6352,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6353
+            }
+          },
+          {
+            "parentId": 6351,
+            "nextId": 6353,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6354
+            }
+          },
+          {
+            "parentId": 6349,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-2xl font-semibold"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6355
+            }
+          },
+          {
+            "parentId": 6349,
+            "nextId": 6355,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6356
+            }
+          },
+          {
+            "parentId": 6356,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Pageviews",
+              "rootId": 6173,
+              "id": 6357
+            }
+          },
+          {
+            "parentId": 6355,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "9",
+              "rootId": 6173,
+              "id": 6358
+            }
+          },
+          {
+            "parentId": 6346,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center gap-4"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6359
+            }
+          },
+          {
+            "parentId": 6359,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {},
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6360
+            }
+          },
+          {
+            "parentId": 6359,
+            "nextId": 6360,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "p-3 bg-green-100 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6361
+            }
+          },
+          {
+            "parentId": 6361,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-users h-6 w-6 text-green-600"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6362
+            }
+          },
+          {
+            "parentId": 6362,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M16 3.13a4 4 0 0 1 0 7.75"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6363
+            }
+          },
+          {
+            "parentId": 6362,
+            "nextId": 6363,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M22 21v-2a4 4 0 0 0-3-3.87"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6364
+            }
+          },
+          {
+            "parentId": 6362,
+            "nextId": 6364,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "9",
+                "cy": "7",
+                "r": "4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6365
+            }
+          },
+          {
+            "parentId": 6362,
+            "nextId": 6365,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6366
+            }
+          },
+          {
+            "parentId": 6360,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-2xl font-semibold"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6367
+            }
+          },
+          {
+            "parentId": 6360,
+            "nextId": 6367,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6368
+            }
+          },
+          {
+            "parentId": 6368,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Unique Visitors",
+              "rootId": 6173,
+              "id": 6369
+            }
+          },
+          {
+            "parentId": 6367,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "2",
+              "rootId": 6173,
+              "id": 6370
+            }
+          },
+          {
+            "parentId": 6285,
+            "nextId": 6286,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "p-3 bg-purple-100 rounded-lg"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6371
+            }
+          },
+          {
+            "parentId": 6371,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-mouse-pointer h-6 w-6 text-purple-600"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6372
+            }
+          },
+          {
+            "parentId": 6372,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "m13 13 6 6"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6373
+            }
+          },
+          {
+            "parentId": 6372,
+            "nextId": 6373,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6374
+            }
+          },
+          {
+            "parentId": 6286,
+            "nextId": 6287,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-sm text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6375
+            }
+          },
+          {
+            "parentId": 6375,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Total Clicks",
+              "rootId": 6173,
+              "id": 6376
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236572413
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "1.2621%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "1.2621%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572413
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "1.59418%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "1.59418%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572441
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "544.2512633557369px 27.41865851926309px"
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 5986,
+            "id": 6117
+          },
+          {
+            "parentId": 5986,
+            "id": 6115
+          }
+        ],
+        "adds": []
+      },
+      "timestamp": 1783236572481
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "2.01693%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "2.01693%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572482
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "549.3695678836652px 22.30035399133476px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572521
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [],
+        "removes": [],
+        "adds": [
+          {
+            "parentId": 6178,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "id": "recharts_measurement_span",
+                "aria-hidden": "true",
+                "style": "position: absolute; top: -20000px; left: 0px; padding: 0px; margin: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; white-space: pre; font-size: 16px; letter-spacing: normal;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6377
+            }
+          },
+          {
+            "parentId": 6377,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "20",
+              "rootId": 6173,
+              "id": 6378
+            }
+          },
+          {
+            "parentId": 6291,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-wrapper",
+                "style": "position: relative; cursor: default; width: 100%; height: 100%; max-height: 300px; max-width: 308px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6379
+            }
+          },
+          {
+            "parentId": 6379,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "tabindex": "-1",
+                "class": "recharts-tooltip-wrapper recharts-tooltip-wrapper-right recharts-tooltip-wrapper-bottom",
+                "style": "visibility: hidden; pointer-events: none; position: absolute; top: 0px; left: 0px; transform: translate(65px, 10px);"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6380
+            }
+          },
+          {
+            "parentId": 6380,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-default-tooltip",
+                "style": "margin: 0px; padding: 10px; background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); white-space: nowrap;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6381
+            }
+          },
+          {
+            "parentId": 6381,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "recharts-tooltip-label",
+                "style": "margin: 0px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6382
+            }
+          },
+          {
+            "parentId": 6300,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-wrapper",
+                "style": "position: relative; cursor: default; width: 100%; height: 100%; max-height: 300px; max-width: 308px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6383
+            }
+          },
+          {
+            "parentId": 6383,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "tabindex": "-1",
+                "class": "recharts-tooltip-wrapper recharts-tooltip-wrapper-right recharts-tooltip-wrapper-bottom",
+                "style": "visibility: hidden; pointer-events: none; position: absolute; top: 0px; left: 0px; transform: translate(65px, 10px);"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6384
+            }
+          },
+          {
+            "parentId": 6384,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-default-tooltip",
+                "style": "margin: 0px; padding: 10px; background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); white-space: nowrap;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6385
+            }
+          },
+          {
+            "parentId": 6385,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "recharts-tooltip-label",
+                "style": "margin: 0px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6386
+            }
+          },
+          {
+            "parentId": 6379,
+            "nextId": 6380,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-legend-wrapper",
+                "style": "position: absolute; width: 298px; height: auto; left: 5px; bottom: 5px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6387
+            }
+          },
+          {
+            "parentId": 6379,
+            "nextId": 6387,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "class": "recharts-surface",
+                "width": "308",
+                "height": "300",
+                "viewBox": "0 0 308 300",
+                "style": "width: 100%; height: 100%;"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6388
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-line"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6389
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": 6389,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis recharts-yAxis yAxis"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6390
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": 6390,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6391
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": 6391,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-grid"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6392
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": 6392,
+            "node": {
+              "type": 2,
+              "tagName": "defs",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6393
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": 6393,
+            "node": {
+              "type": 2,
+              "tagName": "desc",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6394
+            }
+          },
+          {
+            "parentId": 6388,
+            "nextId": 6394,
+            "node": {
+              "type": 2,
+              "tagName": "title",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6395
+            }
+          },
+          {
+            "parentId": 6393,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "clippath",
+              "attributes": {
+                "id": "recharts2-clip"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6396
+            }
+          },
+          {
+            "parentId": 6396,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "rect",
+              "attributes": {
+                "x": "65",
+                "y": "5",
+                "height": "236",
+                "width": "238"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6397
+            }
+          },
+          {
+            "parentId": 6392,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-grid-vertical"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6398
+            }
+          },
+          {
+            "parentId": 6392,
+            "nextId": 6398,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-grid-horizontal"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6399
+            }
+          },
+          {
+            "parentId": 6399,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "5",
+                "x2": "303",
+                "y2": "5"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6400
+            }
+          },
+          {
+            "parentId": 6399,
+            "nextId": 6400,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "64",
+                "x2": "303",
+                "y2": "64"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6401
+            }
+          },
+          {
+            "parentId": 6399,
+            "nextId": 6401,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "123",
+                "x2": "303",
+                "y2": "123"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6402
+            }
+          },
+          {
+            "parentId": 6399,
+            "nextId": 6402,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "182",
+                "x2": "303",
+                "y2": "182"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6403
+            }
+          },
+          {
+            "parentId": 6399,
+            "nextId": 6403,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "241",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6404
+            }
+          },
+          {
+            "parentId": 6398,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "303",
+                "y1": "5",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6405
+            }
+          },
+          {
+            "parentId": 6398,
+            "nextId": 6405,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "223.66666666666666",
+                "y1": "5",
+                "x2": "223.66666666666666",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6406
+            }
+          },
+          {
+            "parentId": 6398,
+            "nextId": 6406,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "144.33333333333331",
+                "y1": "5",
+                "x2": "144.33333333333331",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6407
+            }
+          },
+          {
+            "parentId": 6398,
+            "nextId": 6407,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "5",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6408
+            }
+          },
+          {
+            "parentId": 6391,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-axis-ticks"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6409
+            }
+          },
+          {
+            "parentId": 6391,
+            "nextId": 6409,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "65",
+                "y1": "241",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6410
+            }
+          },
+          {
+            "parentId": 6409,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6411
+            }
+          },
+          {
+            "parentId": 6409,
+            "nextId": 6411,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6412
+            }
+          },
+          {
+            "parentId": 6409,
+            "nextId": 6412,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6413
+            }
+          },
+          {
+            "parentId": 6409,
+            "nextId": 6413,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6414
+            }
+          },
+          {
+            "parentId": 6414,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "stroke": "none",
+                "x": "65",
+                "y": "249",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "middle",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6415
+            }
+          },
+          {
+            "parentId": 6414,
+            "nextId": 6415,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "65",
+                "y1": "247",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6416
+            }
+          },
+          {
+            "parentId": 6415,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "65",
+                "dy": "0.71em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6417
+            }
+          },
+          {
+            "parentId": 6417,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "11:27",
+              "rootId": 6173,
+              "id": 6418
+            }
+          },
+          {
+            "parentId": 6413,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "stroke": "none",
+                "x": "144.33333333333331",
+                "y": "249",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "middle",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6419
+            }
+          },
+          {
+            "parentId": 6413,
+            "nextId": 6419,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "144.33333333333331",
+                "y1": "247",
+                "x2": "144.33333333333331",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6420
+            }
+          },
+          {
+            "parentId": 6419,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "144.33333333333331",
+                "dy": "0.71em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6421
+            }
+          },
+          {
+            "parentId": 6421,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "11:29",
+              "rootId": 6173,
+              "id": 6422
+            }
+          },
+          {
+            "parentId": 6412,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "stroke": "none",
+                "x": "223.66666666666666",
+                "y": "249",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "middle",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6423
+            }
+          },
+          {
+            "parentId": 6412,
+            "nextId": 6423,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "223.66666666666666",
+                "y1": "247",
+                "x2": "223.66666666666666",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6424
+            }
+          },
+          {
+            "parentId": 6423,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "223.66666666666666",
+                "dy": "0.71em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6425
+            }
+          },
+          {
+            "parentId": 6425,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "11:31",
+              "rootId": 6173,
+              "id": 6426
+            }
+          },
+          {
+            "parentId": 6411,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "stroke": "none",
+                "x": "289.0124988555908",
+                "y": "249",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "middle",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6427
+            }
+          },
+          {
+            "parentId": 6411,
+            "nextId": 6427,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "303",
+                "y1": "247",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6428
+            }
+          },
+          {
+            "parentId": 6427,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "289.0124988555908",
+                "dy": "0.71em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6429
+            }
+          },
+          {
+            "parentId": 6429,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "12:58",
+              "rootId": 6173,
+              "id": 6430
+            }
+          },
+          {
+            "parentId": 6390,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-axis-ticks"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6431
+            }
+          },
+          {
+            "parentId": 6390,
+            "nextId": 6431,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "65",
+                "y1": "5",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6432
+            }
+          },
+          {
+            "parentId": 6431,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6433
+            }
+          },
+          {
+            "parentId": 6431,
+            "nextId": 6433,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6434
+            }
+          },
+          {
+            "parentId": 6431,
+            "nextId": 6434,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6435
+            }
+          },
+          {
+            "parentId": 6431,
+            "nextId": 6435,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6436
+            }
+          },
+          {
+            "parentId": 6431,
+            "nextId": 6436,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6437
+            }
+          },
+          {
+            "parentId": 6437,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "241",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6438
+            }
+          },
+          {
+            "parentId": 6437,
+            "nextId": 6438,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "241",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6439
+            }
+          },
+          {
+            "parentId": 6438,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6440
+            }
+          },
+          {
+            "parentId": 6440,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "0",
+              "rootId": 6173,
+              "id": 6441
+            }
+          },
+          {
+            "parentId": 6436,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "182",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6442
+            }
+          },
+          {
+            "parentId": 6436,
+            "nextId": 6442,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "182",
+                "x2": "65",
+                "y2": "182"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6443
+            }
+          },
+          {
+            "parentId": 6442,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6444
+            }
+          },
+          {
+            "parentId": 6444,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "7",
+              "rootId": 6173,
+              "id": 6445
+            }
+          },
+          {
+            "parentId": 6435,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "123",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6446
+            }
+          },
+          {
+            "parentId": 6435,
+            "nextId": 6446,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "123",
+                "x2": "65",
+                "y2": "123"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6447
+            }
+          },
+          {
+            "parentId": 6446,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6448
+            }
+          },
+          {
+            "parentId": 6448,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "14",
+              "rootId": 6173,
+              "id": 6449
+            }
+          },
+          {
+            "parentId": 6434,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "64",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6450
+            }
+          },
+          {
+            "parentId": 6434,
+            "nextId": 6450,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "64",
+                "x2": "65",
+                "y2": "64"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6451
+            }
+          },
+          {
+            "parentId": 6450,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6452
+            }
+          },
+          {
+            "parentId": 6452,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "21",
+              "rootId": 6173,
+              "id": 6453
+            }
+          },
+          {
+            "parentId": 6433,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "12",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6454
+            }
+          },
+          {
+            "parentId": 6433,
+            "nextId": 6454,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "5",
+                "x2": "65",
+                "y2": "5"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6455
+            }
+          },
+          {
+            "parentId": 6454,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6456
+            }
+          },
+          {
+            "parentId": 6456,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "28",
+              "rootId": 6173,
+              "id": 6457
+            }
+          },
+          {
+            "parentId": 6389,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "stroke": "#4f46e5",
+                "stroke-width": "1",
+                "fill": "none",
+                "width": "238",
+                "height": "236",
+                "class": "recharts-curve recharts-line-curve",
+                "stroke-dasharray": "0px 553.0586547851562px",
+                "d": "M65,198.857C78.222,144.071,91.444,89.286,104.667,89.286C117.889,89.286,131.111,123,144.333,123C157.556,123,170.778,21.857,184,21.857C197.222,21.857,210.444,187.619,223.667,198.857C236.889,210.095,250.111,210.095,263.333,215.714C276.556,221.333,289.778,226.952,303,232.571"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6458
+            }
+          },
+          {
+            "parentId": 6387,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "ul",
+              "attributes": {
+                "class": "recharts-default-legend",
+                "style": "padding: 0px; margin: 0px; text-align: center;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6459
+            }
+          },
+          {
+            "parentId": 6459,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "li",
+              "attributes": {
+                "class": "recharts-legend-item legend-item-0",
+                "style": "display: inline-block; margin-right: 10px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6460
+            }
+          },
+          {
+            "parentId": 6460,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "recharts-legend-item-text",
+                "style": "color: rgb(79, 70, 229);"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6461
+            }
+          },
+          {
+            "parentId": 6460,
+            "nextId": 6461,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "class": "recharts-surface",
+                "width": "14",
+                "height": "14",
+                "viewBox": "0 0 32 32",
+                "style": "display: inline-block; vertical-align: middle; margin-right: 4px;"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6462
+            }
+          },
+          {
+            "parentId": 6462,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "stroke-width": "4",
+                "fill": "none",
+                "stroke": "#4f46e5",
+                "d": "M0,16h10.666666666666666\n            A5.333333333333333,5.333333333333333,0,1,1,21.333333333333332,16\n            H32M21.333333333333332,16\n            A5.333333333333333,5.333333333333333,0,1,1,10.666666666666666,16",
+                "class": "recharts-legend-icon"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6463
+            }
+          },
+          {
+            "parentId": 6462,
+            "nextId": 6463,
+            "node": {
+              "type": 2,
+              "tagName": "desc",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6464
+            }
+          },
+          {
+            "parentId": 6462,
+            "nextId": 6464,
+            "node": {
+              "type": 2,
+              "tagName": "title",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6465
+            }
+          },
+          {
+            "parentId": 6461,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "events",
+              "rootId": 6173,
+              "id": 6466
+            }
+          },
+          {
+            "parentId": 6383,
+            "nextId": 6384,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "recharts-legend-wrapper",
+                "style": "position: absolute; width: 298px; height: auto; left: 5px; bottom: 5px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6467
+            }
+          },
+          {
+            "parentId": 6383,
+            "nextId": 6467,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "class": "recharts-surface",
+                "width": "308",
+                "height": "300",
+                "viewBox": "0 0 308 300",
+                "style": "width: 100%; height: 100%;"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6468
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6469
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": 6469,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis recharts-yAxis yAxis"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6470
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": 6470,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6471
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": 6471,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-grid"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6472
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": 6472,
+            "node": {
+              "type": 2,
+              "tagName": "defs",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6473
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": 6473,
+            "node": {
+              "type": 2,
+              "tagName": "desc",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6474
+            }
+          },
+          {
+            "parentId": 6468,
+            "nextId": 6474,
+            "node": {
+              "type": 2,
+              "tagName": "title",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6475
+            }
+          },
+          {
+            "parentId": 6473,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "clippath",
+              "attributes": {
+                "id": "recharts8-clip"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6476
+            }
+          },
+          {
+            "parentId": 6476,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "rect",
+              "attributes": {
+                "x": "65",
+                "y": "5",
+                "height": "236",
+                "width": "238"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6477
+            }
+          },
+          {
+            "parentId": 6472,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-grid-vertical"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6478
+            }
+          },
+          {
+            "parentId": 6472,
+            "nextId": 6478,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-grid-horizontal"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6479
+            }
+          },
+          {
+            "parentId": 6479,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "5",
+                "x2": "303",
+                "y2": "5"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6480
+            }
+          },
+          {
+            "parentId": 6479,
+            "nextId": 6480,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "64",
+                "x2": "303",
+                "y2": "64"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6481
+            }
+          },
+          {
+            "parentId": 6479,
+            "nextId": 6481,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "123",
+                "x2": "303",
+                "y2": "123"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6482
+            }
+          },
+          {
+            "parentId": 6479,
+            "nextId": 6482,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "182",
+                "x2": "303",
+                "y2": "182"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6483
+            }
+          },
+          {
+            "parentId": 6479,
+            "nextId": 6483,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "241",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6484
+            }
+          },
+          {
+            "parentId": 6478,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "303",
+                "y1": "5",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6485
+            }
+          },
+          {
+            "parentId": 6478,
+            "nextId": 6485,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "65",
+                "y1": "5",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6486
+            }
+          },
+          {
+            "parentId": 6478,
+            "nextId": 6486,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "243.5",
+                "y1": "5",
+                "x2": "243.5",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6487
+            }
+          },
+          {
+            "parentId": 6478,
+            "nextId": 6487,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "stroke-dasharray": "3 3",
+                "stroke": "#ccc",
+                "fill": "none",
+                "x": "65",
+                "y": "5",
+                "width": "238",
+                "height": "236",
+                "x1": "124.5",
+                "y1": "5",
+                "x2": "124.5",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6488
+            }
+          },
+          {
+            "parentId": 6471,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-axis-ticks"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6489
+            }
+          },
+          {
+            "parentId": 6471,
+            "nextId": 6489,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "65",
+                "y1": "241",
+                "x2": "303",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6490
+            }
+          },
+          {
+            "parentId": 6489,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6491
+            }
+          },
+          {
+            "parentId": 6489,
+            "nextId": 6491,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6492
+            }
+          },
+          {
+            "parentId": 6492,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "stroke": "none",
+                "x": "124.5",
+                "y": "249",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "middle",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6493
+            }
+          },
+          {
+            "parentId": 6492,
+            "nextId": 6493,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "124.5",
+                "y1": "247",
+                "x2": "124.5",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6494
+            }
+          },
+          {
+            "parentId": 6493,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "124.5",
+                "dy": "0.71em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6495
+            }
+          },
+          {
+            "parentId": 6495,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "pageview",
+              "rootId": 6173,
+              "id": 6496
+            }
+          },
+          {
+            "parentId": 6491,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "stroke": "none",
+                "x": "243.5",
+                "y": "249",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "middle",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6497
+            }
+          },
+          {
+            "parentId": 6491,
+            "nextId": 6497,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "bottom",
+                "width": "238",
+                "height": "30",
+                "x": "65",
+                "y": "241",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "243.5",
+                "y1": "247",
+                "x2": "243.5",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6498
+            }
+          },
+          {
+            "parentId": 6497,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "243.5",
+                "dy": "0.71em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6499
+            }
+          },
+          {
+            "parentId": 6499,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "click",
+              "rootId": 6173,
+              "id": 6500
+            }
+          },
+          {
+            "parentId": 6470,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-cartesian-axis-ticks"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6501
+            }
+          },
+          {
+            "parentId": 6470,
+            "nextId": 6501,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "65",
+                "y1": "5",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6502
+            }
+          },
+          {
+            "parentId": 6501,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6503
+            }
+          },
+          {
+            "parentId": 6501,
+            "nextId": 6503,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6504
+            }
+          },
+          {
+            "parentId": 6501,
+            "nextId": 6504,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6505
+            }
+          },
+          {
+            "parentId": 6501,
+            "nextId": 6505,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6506
+            }
+          },
+          {
+            "parentId": 6501,
+            "nextId": 6506,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-cartesian-axis-tick"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6507
+            }
+          },
+          {
+            "parentId": 6507,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "241",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6508
+            }
+          },
+          {
+            "parentId": 6507,
+            "nextId": 6508,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "241",
+                "x2": "65",
+                "y2": "241"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6509
+            }
+          },
+          {
+            "parentId": 6508,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6510
+            }
+          },
+          {
+            "parentId": 6510,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "0",
+              "rootId": 6173,
+              "id": 6511
+            }
+          },
+          {
+            "parentId": 6506,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "182",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6512
+            }
+          },
+          {
+            "parentId": 6506,
+            "nextId": 6512,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "182",
+                "x2": "65",
+                "y2": "182"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6513
+            }
+          },
+          {
+            "parentId": 6512,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6514
+            }
+          },
+          {
+            "parentId": 6514,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "20",
+              "rootId": 6173,
+              "id": 6515
+            }
+          },
+          {
+            "parentId": 6505,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "123",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6516
+            }
+          },
+          {
+            "parentId": 6505,
+            "nextId": 6516,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "123",
+                "x2": "65",
+                "y2": "123"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6517
+            }
+          },
+          {
+            "parentId": 6516,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6518
+            }
+          },
+          {
+            "parentId": 6518,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "40",
+              "rootId": 6173,
+              "id": 6519
+            }
+          },
+          {
+            "parentId": 6504,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "64",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6520
+            }
+          },
+          {
+            "parentId": 6504,
+            "nextId": 6520,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "64",
+                "x2": "65",
+                "y2": "64"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6521
+            }
+          },
+          {
+            "parentId": 6520,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6522
+            }
+          },
+          {
+            "parentId": 6522,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "60",
+              "rootId": 6173,
+              "id": 6523
+            }
+          },
+          {
+            "parentId": 6503,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "text",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "stroke": "none",
+                "x": "57",
+                "y": "12",
+                "class": "recharts-text recharts-cartesian-axis-tick-value",
+                "text-anchor": "end",
+                "fill": "#666"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6524
+            }
+          },
+          {
+            "parentId": 6503,
+            "nextId": 6524,
+            "node": {
+              "type": 2,
+              "tagName": "line",
+              "attributes": {
+                "orientation": "left",
+                "width": "60",
+                "height": "236",
+                "x": "5",
+                "y": "5",
+                "class": "recharts-cartesian-axis-tick-line",
+                "stroke": "#666",
+                "fill": "none",
+                "x1": "59",
+                "y1": "5",
+                "x2": "65",
+                "y2": "5"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6525
+            }
+          },
+          {
+            "parentId": 6524,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "tspan",
+              "attributes": {
+                "x": "57",
+                "dy": "0.355em"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6526
+            }
+          },
+          {
+            "parentId": 6526,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "80",
+              "rootId": 6173,
+              "id": 6527
+            }
+          },
+          {
+            "parentId": 6469,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangles"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6528
+            }
+          },
+          {
+            "parentId": 6528,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6529
+            }
+          },
+          {
+            "parentId": 6529,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6530
+            }
+          },
+          {
+            "parentId": 6529,
+            "nextId": 6530,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6531
+            }
+          },
+          {
+            "parentId": 6467,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "ul",
+              "attributes": {
+                "class": "recharts-default-legend",
+                "style": "padding: 0px; margin: 0px; text-align: center;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6532
+            }
+          },
+          {
+            "parentId": 6532,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "li",
+              "attributes": {
+                "class": "recharts-legend-item legend-item-0",
+                "style": "display: inline-block; margin-right: 10px;"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6533
+            }
+          },
+          {
+            "parentId": 6533,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "recharts-legend-item-text",
+                "style": "color: rgb(79, 70, 229);"
+              },
+              "childNodes": [],
+              "rootId": 6173,
+              "id": 6534
+            }
+          },
+          {
+            "parentId": 6533,
+            "nextId": 6534,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "class": "recharts-surface",
+                "width": "14",
+                "height": "14",
+                "viewBox": "0 0 32 32",
+                "style": "display: inline-block; vertical-align: middle; margin-right: 4px;"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6535
+            }
+          },
+          {
+            "parentId": 6535,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "stroke": "none",
+                "fill": "#4f46e5",
+                "d": "M0,4h32v24h-32z",
+                "class": "recharts-legend-icon"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6536
+            }
+          },
+          {
+            "parentId": 6535,
+            "nextId": 6536,
+            "node": {
+              "type": 2,
+              "tagName": "desc",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6537
+            }
+          },
+          {
+            "parentId": 6535,
+            "nextId": 6537,
+            "node": {
+              "type": 2,
+              "tagName": "title",
+              "attributes": {},
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 6173,
+              "id": 6538
+            }
+          },
+          {
+            "parentId": 6534,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "count",
+              "rootId": 6173,
+              "id": 6539
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236572525
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "2.41991%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "2.41991%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236572526
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-32-537Z"
+}

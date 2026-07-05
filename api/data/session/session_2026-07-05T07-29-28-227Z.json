@@ -1,0 +1,134 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:28.227Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 683,
+            "y": 295,
+            "id": 2868,
+            "timeOffset": -439
+          },
+          {
+            "x": 700,
+            "y": 351,
+            "id": 2868,
+            "timeOffset": -375
+          },
+          {
+            "x": 704,
+            "y": 374,
+            "id": 2866,
+            "timeOffset": -312
+          },
+          {
+            "x": 684,
+            "y": 375,
+            "id": 2866,
+            "timeOffset": -119
+          }
+        ]
+      },
+      "timestamp": 1783236567663
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [],
+        "removes": [
+          {
+            "parentId": 2894,
+            "id": 2895
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 2894,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "class": "icon",
+                "viewBox": "0 0 1024 1024",
+                "version": "1.1",
+                "xmlns": "http://www.w3.org/2000/svg",
+                "xmlns:xlink": "http://www.w3.org/1999/xlink",
+                "width": "16",
+                "height": "16"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "id": 5667
+            }
+          },
+          {
+            "parentId": 5667,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M170.65984 896l0-768 640 384zM644.66944\n              512l-388.66944-233.32864 0 466.65728z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "id": 5668
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236567684
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 678,
+            "y": 375,
+            "id": 2866,
+            "timeOffset": -474
+          },
+          {
+            "x": 677,
+            "y": 375,
+            "id": 2866,
+            "timeOffset": -374
+          },
+          {
+            "x": 676,
+            "y": 375,
+            "id": 2866,
+            "timeOffset": -238
+          },
+          {
+            "x": 666,
+            "y": 385,
+            "id": 2866,
+            "timeOffset": -170
+          },
+          {
+            "x": 663,
+            "y": 389,
+            "id": 2866,
+            "timeOffset": -105
+          }
+        ]
+      },
+      "timestamp": 1783236568167
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-28-227Z"
+}

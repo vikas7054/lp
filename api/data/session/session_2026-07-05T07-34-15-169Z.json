@@ -1,0 +1,174 @@
+{
+  "sessionId": "cb1d83a1-17b8-430f-8cab-f3698c6e0bb1",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:34:15.169Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 472,
+            "y": 235,
+            "id": 443,
+            "timeOffset": -435
+          },
+          {
+            "x": 472,
+            "y": 236,
+            "id": 434,
+            "timeOffset": -266
+          },
+          {
+            "x": 472,
+            "y": 237,
+            "id": 470,
+            "timeOffset": -162
+          },
+          {
+            "x": 472,
+            "y": 238,
+            "id": 470,
+            "timeOffset": -56
+          }
+        ]
+      },
+      "timestamp": 1783236854130
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 300
+      },
+      "timestamp": 1783236854387
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 100
+      },
+      "timestamp": 1783236854540
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 472,
+            "y": 238,
+            "id": 470,
+            "timeOffset": -291
+          },
+          {
+            "x": 448,
+            "y": 238,
+            "id": 443,
+            "timeOffset": -50
+          }
+        ]
+      },
+      "timestamp": 1783236854638
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 0
+      },
+      "timestamp": 1783236854694
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 1,
+        "id": 67,
+        "x": 24,
+        "y": 159
+      },
+      "timestamp": 1783236855069
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 6,
+        "id": 65
+      },
+      "timestamp": 1783236855069
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 5,
+        "id": 67
+      },
+      "timestamp": 1783236855069
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 175,
+            "y": 197,
+            "id": 66,
+            "timeOffset": -486
+          },
+          {
+            "x": 3,
+            "y": 152,
+            "id": 61,
+            "timeOffset": -202
+          },
+          {
+            "x": 20,
+            "y": 159,
+            "id": 67,
+            "timeOffset": -128
+          },
+          {
+            "x": 23,
+            "y": 159,
+            "id": 67,
+            "timeOffset": -69
+          },
+          {
+            "x": 39,
+            "y": 174,
+            "id": 66,
+            "timeOffset": 0
+          }
+        ]
+      },
+      "timestamp": 1783236855138
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 0,
+        "id": 66,
+        "x": 51,
+        "y": 181
+      },
+      "timestamp": 1783236855155
+    }
+  ],
+  "recordedAt": "2026-07-05T07-34-15-169Z"
+}

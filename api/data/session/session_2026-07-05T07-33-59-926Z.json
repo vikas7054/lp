@@ -1,0 +1,224 @@
+{
+  "sessionId": "cb1d83a1-17b8-430f-8cab-f3698c6e0bb1",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:33:59.926Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "699.4818596776016px 22.38001776380463px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839628
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "704.3541115856277px 17.50776585577853px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839661
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "707.9912906737507px 13.870586767655595px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839692
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 434,
+            "y": 247,
+            "id": 145,
+            "timeOffset": -468
+          },
+          {
+            "x": 318,
+            "y": 231,
+            "id": 58,
+            "timeOffset": -402
+          },
+          {
+            "x": 214,
+            "y": 190,
+            "id": 66,
+            "timeOffset": -337
+          },
+          {
+            "x": 152,
+            "y": 152,
+            "id": 67,
+            "timeOffset": -266
+          },
+          {
+            "x": 143,
+            "y": 139,
+            "id": 67,
+            "timeOffset": -201
+          },
+          {
+            "x": 141,
+            "y": 139,
+            "id": 67,
+            "timeOffset": -105
+          },
+          {
+            "x": 138,
+            "y": 141,
+            "id": 67,
+            "timeOffset": 0
+          }
+        ]
+      },
+      "timestamp": 1783236839731
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "712.236702453016px 9.6251749883902px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839733
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "714.8264406356168px 7.035436805789459px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839767
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "716.9764018834919px 4.885475557914333px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839799
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "718.8210566853418px 3.040820756064477px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839832
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "720.518694761333px 1.3431826800732551px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839872
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 288,
+            "attributes": {
+              "stroke-dasharray": "721.3440216615882px 0.5178557798180918px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236839904
+    }
+  ],
+  "recordedAt": "2026-07-05T07-33-59-926Z"
+}

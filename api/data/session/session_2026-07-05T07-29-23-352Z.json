@@ -1,0 +1,437 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:23.352Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2869,
+            "attributes": {
+              "style": {
+                "left": "928px",
+                "top": "373px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563229
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 3320,
+            "attributes": {
+              "class": "recharts-rectangle :hover"
+            }
+          },
+          {
+            "id": 3319,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangle :hover"
+            }
+          },
+          {
+            "id": 3268,
+            "attributes": {
+              "class": "recharts-layer :hover"
+            }
+          },
+          {
+            "id": 3267,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangles :hover"
+            }
+          },
+          {
+            "id": 3208,
+            "attributes": {
+              "class": "recharts-layer recharts-bar :hover"
+            }
+          },
+          {
+            "id": 3207,
+            "attributes": {
+              "class": "recharts-surface :hover"
+            }
+          },
+          {
+            "id": 3122,
+            "attributes": {
+              "class": "recharts-wrapper :hover"
+            }
+          },
+          {
+            "id": 3039,
+            "attributes": {
+              "class": "recharts-responsive-container :hover"
+            }
+          },
+          {
+            "id": 3028,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 3015,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 2973,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 2972,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 2971,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 2944,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 2942,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 2917,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 3123,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 83.0949px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563229
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "54.6757%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "54.6757%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563229
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 3123,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 77.0871px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563261
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "55.0035%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "55.0035%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563261
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2869,
+            "attributes": {
+              "style": {
+                "left": "914px",
+                "top": "360px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563293
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 3320,
+            "attributes": {
+              "class": "recharts-rectangle :hover"
+            }
+          },
+          {
+            "id": 3319,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangle :hover"
+            }
+          },
+          {
+            "id": 3268,
+            "attributes": {
+              "class": "recharts-layer :hover"
+            }
+          },
+          {
+            "id": 3267,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangles :hover"
+            }
+          },
+          {
+            "id": 3208,
+            "attributes": {
+              "class": "recharts-layer recharts-bar :hover"
+            }
+          },
+          {
+            "id": 3207,
+            "attributes": {
+              "class": "recharts-surface :hover"
+            }
+          },
+          {
+            "id": 3122,
+            "attributes": {
+              "class": "recharts-wrapper :hover"
+            }
+          },
+          {
+            "id": 3039,
+            "attributes": {
+              "class": "recharts-responsive-container :hover"
+            }
+          },
+          {
+            "id": 3028,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 3015,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 2973,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 2972,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 2971,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 2944,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 2942,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 2917,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 3123,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 70.078px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563294
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "55.3398%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "55.3398%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563294
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 3123,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 65.0715px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563335
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "55.771%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "55.771%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236563335
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-23-352Z"
+}

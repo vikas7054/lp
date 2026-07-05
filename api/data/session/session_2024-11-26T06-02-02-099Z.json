@@ -1,0 +1,14 @@
+{
+  "sessionId": "aa27f19b-ce2b-4dbf-9e5d-27caa7cb8296",
+  "visitorId": "9f74e0b7-a33f-4d53-8afc-7a46c0bf000d",
+  "timestamp": "2024-11-26T06:02:02.099Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-8wqnnhw2--5173--88b6dd69.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    "{\"type\":3,\"data\":{\"source\":1,\"positions\":[{\"x\":474,\"y\":194,\"id\":611,\"timeOffset\":-462},{\"x\":520,\"y\":198,\"id\":611,\"timeOffset\":-411},{\"x\":565,\"y\":194,\"id\":611,\"timeOffset\":-357},{\"x\":603,\"y\":183,\"id\":611,\"timeOffset\":-304},{\"x\":628,\"y\":181,\"id\":611,\"timeOffset\":-254},{\"x\":643,\"y\":182,\"id\":611,\"timeOffset\":-199},{\"x\":655,\"y\":182,\"id\":611,\"timeOffset\":-147},{\"x\":672,\"y\":182,\"id\":611,\"timeOffset\":-96},{\"x\":685,\"y\":183,\"id\":635,\"timeOffset\":-41}]},\"timestamp\":1732600919340}",
+    "{\"type\":3,\"data\":{\"source\":1,\"positions\":[{\"x\":692,\"y\":185,\"id\":612,\"timeOffset\":-490},{\"x\":695,\"y\":186,\"id\":635,\"timeOffset\":-439},{\"x\":693,\"y\":186,\"id\":612,\"timeOffset\":-375},{\"x\":419,\"y\":210,\"id\":611,\"timeOffset\":-323},{\"x\":60,\"y\":209,\"id\":53,\"timeOffset\":-272}]},\"timestamp\":1732600919841}",
+    "{\"type\":3,\"data\":{\"source\":2,\"type\":6,\"id\":53},\"timestamp\":1732600920116}"
+  ],
+  "recordedAt": "2024-11-26T06-02-02-099Z"
+}

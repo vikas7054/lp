@@ -1,0 +1,321 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:17.465Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 6,
+        "id": 66
+      },
+      "timestamp": 1783236554380
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 775,
+            "y": 240,
+            "id": 2768,
+            "timeOffset": -441
+          },
+          {
+            "x": 775,
+            "y": 271,
+            "id": 2832,
+            "timeOffset": -377
+          },
+          {
+            "x": 775,
+            "y": 279,
+            "id": 2832,
+            "timeOffset": -142
+          },
+          {
+            "x": 776,
+            "y": 281,
+            "id": 2833,
+            "timeOffset": -37
+          }
+        ]
+      },
+      "timestamp": 1783236554415
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 0,
+        "id": 2833,
+        "x": 776,
+        "y": 291
+      },
+      "timestamp": 1783236554473
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 2,
+        "id": 2833,
+        "x": 776,
+        "y": 291
+      },
+      "timestamp": 1783236554473
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 776,
+            "y": 281,
+            "id": 2833,
+            "timeOffset": -486
+          },
+          {
+            "x": 776,
+            "y": 298,
+            "id": 2833,
+            "timeOffset": -417
+          },
+          {
+            "x": 704,
+            "y": 308,
+            "id": 2768,
+            "timeOffset": -353
+          },
+          {
+            "x": 593,
+            "y": 297,
+            "id": 2768,
+            "timeOffset": -273
+          },
+          {
+            "x": 568,
+            "y": 297,
+            "id": 2768,
+            "timeOffset": -200
+          },
+          {
+            "x": 541,
+            "y": 291,
+            "id": 2758,
+            "timeOffset": -144
+          },
+          {
+            "x": 521,
+            "y": 283,
+            "id": 2763,
+            "timeOffset": -71
+          },
+          {
+            "x": 509,
+            "y": 281,
+            "id": 2763,
+            "timeOffset": -8
+          }
+        ]
+      },
+      "timestamp": 1783236554920
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 509,
+            "y": 280,
+            "id": 2763,
+            "timeOffset": -315
+          },
+          {
+            "x": 508,
+            "y": 279,
+            "id": 2763,
+            "timeOffset": -227
+          },
+          {
+            "x": 498,
+            "y": 279,
+            "id": 2765,
+            "timeOffset": -153
+          }
+        ]
+      },
+      "timestamp": 1783236555427
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 496,
+            "y": 279,
+            "id": 2766,
+            "timeOffset": -159
+          },
+          {
+            "x": 494,
+            "y": 279,
+            "id": 2765,
+            "timeOffset": -61
+          }
+        ]
+      },
+      "timestamp": 1783236555928
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 480,
+            "y": 284,
+            "id": 2764,
+            "timeOffset": -484
+          },
+          {
+            "x": 428,
+            "y": 315,
+            "id": 2764,
+            "timeOffset": -413
+          },
+          {
+            "x": 405,
+            "y": 326,
+            "id": 2807,
+            "timeOffset": -348
+          },
+          {
+            "x": 387,
+            "y": 331,
+            "id": 2807,
+            "timeOffset": -178
+          },
+          {
+            "x": 384,
+            "y": 327,
+            "id": 2826,
+            "timeOffset": -113
+          },
+          {
+            "x": 384,
+            "y": 323,
+            "id": 2826,
+            "timeOffset": -40
+          }
+        ]
+      },
+      "timestamp": 1783236556434
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 384,
+            "y": 323,
+            "id": 2826,
+            "timeOffset": -270
+          },
+          {
+            "x": 384,
+            "y": 313,
+            "id": 2817,
+            "timeOffset": -208
+          },
+          {
+            "x": 389,
+            "y": 304,
+            "id": 2817,
+            "timeOffset": -144
+          },
+          {
+            "x": 405,
+            "y": 280,
+            "id": 2809,
+            "timeOffset": -80
+          },
+          {
+            "x": 417,
+            "y": 260,
+            "id": 2763,
+            "timeOffset": -16
+          }
+        ]
+      },
+      "timestamp": 1783236556936
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 428,
+            "y": 245,
+            "id": 2776,
+            "timeOffset": -456
+          },
+          {
+            "x": 436,
+            "y": 236,
+            "id": 2777,
+            "timeOffset": -392
+          },
+          {
+            "x": 452,
+            "y": 223,
+            "id": 2777,
+            "timeOffset": -329
+          },
+          {
+            "x": 459,
+            "y": 217,
+            "id": 2777,
+            "timeOffset": -256
+          },
+          {
+            "x": 467,
+            "y": 203,
+            "id": 2777,
+            "timeOffset": -193
+          },
+          {
+            "x": 467,
+            "y": 199,
+            "id": 2777,
+            "timeOffset": -128
+          },
+          {
+            "x": 469,
+            "y": 192,
+            "id": 2777,
+            "timeOffset": -57
+          },
+          {
+            "x": 472,
+            "y": 188,
+            "id": 2777,
+            "timeOffset": 0
+          }
+        ]
+      },
+      "timestamp": 1783236557449
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-17-465Z"
+}

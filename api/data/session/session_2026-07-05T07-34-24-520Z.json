@@ -1,0 +1,255 @@
+{
+  "sessionId": "cb1d83a1-17b8-430f-8cab-f3698c6e0bb1",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:34:24.520Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 1,
+        "id": 477,
+        "x": 380,
+        "y": 291
+      },
+      "timestamp": 1783236864398
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1361,
+            "attributes": {
+              "stroke-dasharray": "472.8130737219121px 80.24558106324417px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864432
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1044,
+            "attributes": {
+              "style": {
+                "width": "0.425888%"
+              }
+            }
+          },
+          {
+            "id": 1040,
+            "attributes": {
+              "style": {
+                "left": "0.425888%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864432
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1030,
+            "attributes": {
+              "style": {
+                "left": "557px",
+                "top": "250px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864472
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1195,
+            "attributes": {
+              "class": "flex justify-between items-center mb-4"
+            }
+          },
+          {
+            "id": 1196,
+            "attributes": {
+              "class": "flex gap-2"
+            }
+          },
+          {
+            "id": 1200,
+            "attributes": {
+              "class": "px-3 py-1 rounded-lg text-sm bg-indigo-600 text-white"
+            }
+          },
+          {
+            "id": 1193,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 1179,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 1137,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 1136,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 1135,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 1112,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 1081,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 1080,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 1361,
+            "attributes": {
+              "stroke-dasharray": "490.5593181467007px 62.49933663845553px"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864473
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1044,
+            "attributes": {
+              "style": {
+                "width": "0.440438%"
+              }
+            }
+          },
+          {
+            "id": 1040,
+            "attributes": {
+              "style": {
+                "left": "0.440438%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864473
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 0,
+        "id": 477,
+        "x": 380,
+        "y": 291
+      },
+      "timestamp": 1783236864499
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 2,
+        "id": 477,
+        "x": 380,
+        "y": 291
+      },
+      "timestamp": 1783236864499
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 4,
+        "id": 477,
+        "x": 380,
+        "y": 291
+      },
+      "timestamp": 1783236864500
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 1030,
+            "attributes": {
+              "style": {
+                "left": "568px",
+                "top": "245px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236864504
+    }
+  ],
+  "recordedAt": "2026-07-05T07-34-24-520Z"
+}

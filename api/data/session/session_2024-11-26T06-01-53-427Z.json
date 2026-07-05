@@ -1,0 +1,21 @@
+{
+  "sessionId": "aa27f19b-ce2b-4dbf-9e5d-27caa7cb8296",
+  "visitorId": "9f74e0b7-a33f-4d53-8afc-7a46c0bf000d",
+  "timestamp": "2024-11-26T06:01:53.427Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-8wqnnhw2--5173--88b6dd69.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"554.5316117639054px 17.138310111094597px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913354}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"555.2044423919881px 16.465479483011904px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913360}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"555.8617166918614px 15.808205183138625px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913368}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"557.1301782596025px 14.53974361539747px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913380}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"557.7416513415016px 13.928270533498448px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913382}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"558.338625801055px 13.331296073945055px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913389}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"558.9188338885753px 12.75108798642475px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913396}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"559.4862508034093px 12.183671071590652px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913403}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"560.0381673412023px 11.631754533797675px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913410}",
+    "{\"type\":3,\"data\":{\"source\":0,\"texts\":[],\"attributes\":[{\"id\":213,\"attributes\":{\"stroke-dasharray\":\"561.1001464488547px 10.56977542614527px\"}}],\"removes\":[],\"adds\":[]},\"timestamp\":1732600913418}"
+  ],
+  "recordedAt": "2024-11-26T06-01-53-427Z"
+}

@@ -1,0 +1,454 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:36.849Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6127,
+            "attributes": {
+              "style": {
+                "left": "927px",
+                "top": "362px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576738
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6581,
+            "attributes": {
+              "class": "recharts-rectangle :hover"
+            }
+          },
+          {
+            "id": 6580,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangle :hover"
+            }
+          },
+          {
+            "id": 6529,
+            "attributes": {
+              "class": "recharts-layer :hover"
+            }
+          },
+          {
+            "id": 6528,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangles :hover"
+            }
+          },
+          {
+            "id": 6469,
+            "attributes": {
+              "class": "recharts-layer recharts-bar :hover"
+            }
+          },
+          {
+            "id": 6468,
+            "attributes": {
+              "class": "recharts-surface :hover"
+            }
+          },
+          {
+            "id": 6383,
+            "attributes": {
+              "class": "recharts-wrapper :hover"
+            }
+          },
+          {
+            "id": 6300,
+            "attributes": {
+              "class": "recharts-responsive-container :hover"
+            }
+          },
+          {
+            "id": 6289,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 6276,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 6234,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 6233,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 6232,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 6209,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6178,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6177,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6384,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 72.0806px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576738
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "45.9363%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "45.9363%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576738
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 603,
+            "y": 538,
+            "id": 6130,
+            "timeOffset": -426
+          },
+          {
+            "x": 616,
+            "y": 525,
+            "id": 6124,
+            "timeOffset": -361
+          },
+          {
+            "x": 632,
+            "y": 508,
+            "id": 6124,
+            "timeOffset": -288
+          },
+          {
+            "x": 643,
+            "y": 503,
+            "id": 6124,
+            "timeOffset": -224
+          },
+          {
+            "x": 648,
+            "y": 499,
+            "id": 6124,
+            "timeOffset": -160
+          },
+          {
+            "x": 650,
+            "y": 497,
+            "id": 6124,
+            "timeOffset": -64
+          }
+        ]
+      },
+      "timestamp": 1783236576768
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6384,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 79.0897px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576769
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "46.2632%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "46.2632%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576769
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6127,
+            "attributes": {
+              "style": {
+                "left": "930px",
+                "top": "375px"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576802
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6581,
+            "attributes": {
+              "class": "recharts-rectangle :hover"
+            }
+          },
+          {
+            "id": 6580,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangle :hover"
+            }
+          },
+          {
+            "id": 6529,
+            "attributes": {
+              "class": "recharts-layer :hover"
+            }
+          },
+          {
+            "id": 6528,
+            "attributes": {
+              "class": "recharts-layer recharts-bar-rectangles :hover"
+            }
+          },
+          {
+            "id": 6469,
+            "attributes": {
+              "class": "recharts-layer recharts-bar :hover"
+            }
+          },
+          {
+            "id": 6468,
+            "attributes": {
+              "class": "recharts-surface :hover"
+            }
+          },
+          {
+            "id": 6383,
+            "attributes": {
+              "class": "recharts-wrapper :hover"
+            }
+          },
+          {
+            "id": 6300,
+            "attributes": {
+              "class": "recharts-responsive-container :hover"
+            }
+          },
+          {
+            "id": 6289,
+            "attributes": {
+              "class": "bg-white p-6 rounded-xl shadow-sm :hover"
+            }
+          },
+          {
+            "id": 6276,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-2 gap-6 :hover"
+            }
+          },
+          {
+            "id": 6234,
+            "attributes": {
+              "class": "min-h-screen bg-gray-50 p-8 :hover"
+            }
+          },
+          {
+            "id": 6233,
+            "attributes": {
+              "class": "flex-1 :hover"
+            }
+          },
+          {
+            "id": 6232,
+            "attributes": {
+              "class": "flex min-h-screen :hover"
+            }
+          },
+          {
+            "id": 6209,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6178,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6177,
+            "attributes": {
+              "class": ":hover"
+            }
+          },
+          {
+            "id": 6384,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 85.0975px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576802
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6141,
+            "attributes": {
+              "style": {
+                "width": "46.5989%"
+              }
+            }
+          },
+          {
+            "id": 6137,
+            "attributes": {
+              "style": {
+                "left": "46.5989%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576802
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 6384,
+            "attributes": {
+              "style": {
+                "transform": "translate(142.112px, 93.1079px)"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236576834
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-36-849Z"
+}

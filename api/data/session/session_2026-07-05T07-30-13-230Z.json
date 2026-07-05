@@ -1,0 +1,151 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:30:13.230Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 200
+      },
+      "timestamp": 1783236612004
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 14437,
+            "attributes": {
+              "style": {
+                "visibility": "hidden",
+                "transition-behavior": false,
+                "transition-duration": false,
+                "transition-timing-function": false,
+                "transition-delay": false,
+                "transition-property": false
+              }
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 14528,
+            "id": 14685
+          },
+          {
+            "parentId": 14438,
+            "id": 14686
+          }
+        ],
+        "adds": []
+      },
+      "timestamp": 1783236612008
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 400
+      },
+      "timestamp": 1783236612162
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 756,
+            "y": 265,
+            "id": 14528,
+            "timeOffset": -425
+          },
+          {
+            "x": 736,
+            "y": 278,
+            "id": 14574,
+            "timeOffset": -368
+          },
+          {
+            "x": 719,
+            "y": 293,
+            "id": 14389,
+            "timeOffset": -304
+          },
+          {
+            "x": 714,
+            "y": 298,
+            "id": 14389,
+            "timeOffset": -249
+          },
+          {
+            "x": 654,
+            "y": 316,
+            "id": 14394,
+            "timeOffset": -183
+          },
+          {
+            "x": 580,
+            "y": 337,
+            "id": 14394,
+            "timeOffset": -103
+          },
+          {
+            "x": 568,
+            "y": 339,
+            "id": 14394,
+            "timeOffset": 0
+          }
+        ]
+      },
+      "timestamp": 1783236612428
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 500
+      },
+      "timestamp": 1783236612785
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 555,
+            "y": 341,
+            "id": 14394,
+            "timeOffset": -355
+          }
+        ]
+      },
+      "timestamp": 1783236612930
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 513.5999755859375
+      },
+      "timestamp": 1783236612938
+    }
+  ],
+  "recordedAt": "2026-07-05T07-30-13-230Z"
+}

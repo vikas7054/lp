@@ -1,0 +1,1341 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:26.100Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 3,
+        "id": 1,
+        "x": 0,
+        "y": 0
+      },
+      "timestamp": 1783236565864
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "81.9649%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "81.9649%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236565873
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 684,
+            "y": 351,
+            "id": 2868,
+            "timeOffset": -459
+          },
+          {
+            "x": 673,
+            "y": 275,
+            "id": 2868,
+            "timeOffset": -395
+          },
+          {
+            "x": 672,
+            "y": 261,
+            "id": 2868,
+            "timeOffset": -331
+          },
+          {
+            "x": 672,
+            "y": 259,
+            "id": 2868,
+            "timeOffset": -261
+          }
+        ]
+      },
+      "timestamp": 1783236565896
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5425,
+            "attributes": {
+              "class": "lg:col-span-1 bg-white rounded-xl shadow-sm overflow-hidden"
+            }
+          },
+          {
+            "id": 5424,
+            "attributes": {
+              "class": "grid grid-cols-1 lg:grid-cols-3 gap-6"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": [
+          {
+            "parentId": 5425,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "divide-y divide-gray-200 max-h-[calc(100vh-250px)] overflow-y-auto"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5428
+            }
+          },
+          {
+            "parentId": 5428,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "button",
+              "attributes": {
+                "class": "w-full text-left p-4 hover:bg-gray-50 transition-colors "
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5429
+            }
+          },
+          {
+            "parentId": 5429,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-start justify-between"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5430
+            }
+          },
+          {
+            "parentId": 5430,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-play h-5 w-5 text-gray-400 flex-shrink-0"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5431
+            }
+          },
+          {
+            "parentId": 5431,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polygon",
+              "attributes": {
+                "points": "5 3 19 12 5 21 5 3"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5432
+            }
+          },
+          {
+            "parentId": 5424,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "lg:col-span-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5433
+            }
+          },
+          {
+            "parentId": 5433,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "bg-white rounded-xl shadow-sm p-6 flex flex-col items-center justify-center h-[calc(100vh-250px)]"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5434
+            }
+          },
+          {
+            "parentId": 5434,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "p",
+              "attributes": {
+                "class": "text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5435
+            }
+          },
+          {
+            "parentId": 5435,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "Select a session to watch the replay",
+              "rootId": 2915,
+              "id": 5436
+            }
+          },
+          {
+            "parentId": 5425,
+            "nextId": 5428,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "p-4 border-b border-gray-200"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5437
+            }
+          },
+          {
+            "parentId": 5437,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "h2",
+              "attributes": {
+                "class": "text-lg font-semibold"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5438
+            }
+          },
+          {
+            "parentId": 5438,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": ")",
+              "rootId": 2915,
+              "id": 5439
+            }
+          },
+          {
+            "parentId": 5428,
+            "nextId": 5429,
+            "node": {
+              "type": 2,
+              "tagName": "button",
+              "attributes": {
+                "class": "w-full text-left p-4 hover:bg-gray-50 transition-colors "
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5440
+            }
+          },
+          {
+            "parentId": 5440,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-start justify-between"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5441
+            }
+          },
+          {
+            "parentId": 5441,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-play h-5 w-5 text-gray-400 flex-shrink-0"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5442
+            }
+          },
+          {
+            "parentId": 5441,
+            "nextId": 5442,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "space-y-1"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5443
+            }
+          },
+          {
+            "parentId": 5443,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center space-x-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5444
+            }
+          },
+          {
+            "parentId": 5443,
+            "nextId": 5444,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center space-x-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5445
+            }
+          },
+          {
+            "parentId": 5443,
+            "nextId": 5445,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center space-x-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5446
+            }
+          },
+          {
+            "parentId": 5446,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5447
+            }
+          },
+          {
+            "parentId": 5446,
+            "nextId": 5447,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-calendar h-4 w-4 text-gray-400"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5448
+            }
+          },
+          {
+            "parentId": 5448,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M3 10h18"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5449
+            }
+          },
+          {
+            "parentId": 5448,
+            "nextId": 5449,
+            "node": {
+              "type": 2,
+              "tagName": "rect",
+              "attributes": {
+                "width": "18",
+                "height": "18",
+                "x": "3",
+                "y": "4",
+                "rx": "2"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5450
+            }
+          },
+          {
+            "parentId": 5448,
+            "nextId": 5450,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M16 2v4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5451
+            }
+          },
+          {
+            "parentId": 5448,
+            "nextId": 5451,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M8 2v4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5452
+            }
+          },
+          {
+            "parentId": 5447,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "7/5/2026",
+              "rootId": 2915,
+              "id": 5453
+            }
+          },
+          {
+            "parentId": 5445,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-xs text-gray-400"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5454
+            }
+          },
+          {
+            "parentId": 5445,
+            "nextId": 5454,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-sm text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5455
+            }
+          },
+          {
+            "parentId": 5445,
+            "nextId": 5455,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-4 w-4 text-gray-400"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5456
+            }
+          },
+          {
+            "parentId": 5456,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5457
+            }
+          },
+          {
+            "parentId": 5456,
+            "nextId": 5457,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5458
+            }
+          },
+          {
+            "parentId": 5455,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "7s",
+              "rootId": 2915,
+              "id": 5459
+            }
+          },
+          {
+            "parentId": 5454,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": " events)",
+              "rootId": 2915,
+              "id": 5460
+            }
+          },
+          {
+            "parentId": 5454,
+            "nextId": 5460,
+            "node": {
+              "type": 3,
+              "textContent": "97",
+              "rootId": 2915,
+              "id": 5461
+            }
+          },
+          {
+            "parentId": 5454,
+            "nextId": 5461,
+            "node": {
+              "type": 3,
+              "textContent": "(",
+              "rootId": 2915,
+              "id": 5462
+            }
+          },
+          {
+            "parentId": 5444,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5463
+            }
+          },
+          {
+            "parentId": 5444,
+            "nextId": 5463,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-user h-4 w-4 text-gray-400"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5464
+            }
+          },
+          {
+            "parentId": 5464,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "7",
+                "r": "4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5465
+            }
+          },
+          {
+            "parentId": 5464,
+            "nextId": 5465,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5466
+            }
+          },
+          {
+            "parentId": 5463,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "...",
+              "rootId": 2915,
+              "id": 5467
+            }
+          },
+          {
+            "parentId": 5463,
+            "nextId": 5467,
+            "node": {
+              "type": 3,
+              "textContent": "dcb032f4",
+              "rootId": 2915,
+              "id": 5468
+            }
+          },
+          {
+            "parentId": 5442,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polygon",
+              "attributes": {
+                "points": "5 3 19 12 5 21 5 3"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5469
+            }
+          },
+          {
+            "parentId": 5430,
+            "nextId": 5431,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "space-y-1"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5470
+            }
+          },
+          {
+            "parentId": 5470,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center space-x-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5471
+            }
+          },
+          {
+            "parentId": 5470,
+            "nextId": 5471,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center space-x-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5472
+            }
+          },
+          {
+            "parentId": 5470,
+            "nextId": 5472,
+            "node": {
+              "type": 2,
+              "tagName": "div",
+              "attributes": {
+                "class": "flex items-center space-x-2"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5473
+            }
+          },
+          {
+            "parentId": 5473,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-sm font-medium"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5474
+            }
+          },
+          {
+            "parentId": 5473,
+            "nextId": 5474,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-calendar h-4 w-4 text-gray-400"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5475
+            }
+          },
+          {
+            "parentId": 5475,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M3 10h18"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5476
+            }
+          },
+          {
+            "parentId": 5475,
+            "nextId": 5476,
+            "node": {
+              "type": 2,
+              "tagName": "rect",
+              "attributes": {
+                "width": "18",
+                "height": "18",
+                "x": "3",
+                "y": "4",
+                "rx": "2"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5477
+            }
+          },
+          {
+            "parentId": 5475,
+            "nextId": 5477,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M16 2v4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5478
+            }
+          },
+          {
+            "parentId": 5475,
+            "nextId": 5478,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M8 2v4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5479
+            }
+          },
+          {
+            "parentId": 5474,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "11/26/2024",
+              "rootId": 2915,
+              "id": 5480
+            }
+          },
+          {
+            "parentId": 5472,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-xs text-gray-400"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5481
+            }
+          },
+          {
+            "parentId": 5472,
+            "nextId": 5481,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-sm text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5482
+            }
+          },
+          {
+            "parentId": 5472,
+            "nextId": 5482,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-clock h-4 w-4 text-gray-400"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5483
+            }
+          },
+          {
+            "parentId": 5483,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polyline",
+              "attributes": {
+                "points": "12 6 12 12 16 14"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5484
+            }
+          },
+          {
+            "parentId": 5483,
+            "nextId": 5484,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5485
+            }
+          },
+          {
+            "parentId": 5482,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "37s",
+              "rootId": 2915,
+              "id": 5486
+            }
+          },
+          {
+            "parentId": 5481,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": " events)",
+              "rootId": 2915,
+              "id": 5487
+            }
+          },
+          {
+            "parentId": 5481,
+            "nextId": 5487,
+            "node": {
+              "type": 3,
+              "textContent": "324",
+              "rootId": 2915,
+              "id": 5488
+            }
+          },
+          {
+            "parentId": 5481,
+            "nextId": 5488,
+            "node": {
+              "type": 3,
+              "textContent": "(",
+              "rootId": 2915,
+              "id": 5489
+            }
+          },
+          {
+            "parentId": 5471,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "span",
+              "attributes": {
+                "class": "text-xs text-gray-500"
+              },
+              "childNodes": [],
+              "rootId": 2915,
+              "id": 5490
+            }
+          },
+          {
+            "parentId": 5471,
+            "nextId": 5490,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-user h-4 w-4 text-gray-400"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5491
+            }
+          },
+          {
+            "parentId": 5491,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "circle",
+              "attributes": {
+                "cx": "12",
+                "cy": "7",
+                "r": "4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5492
+            }
+          },
+          {
+            "parentId": 5491,
+            "nextId": 5492,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "d": "M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5493
+            }
+          },
+          {
+            "parentId": 5490,
+            "nextId": null,
+            "node": {
+              "type": 3,
+              "textContent": "...",
+              "rootId": 2915,
+              "id": 5494
+            }
+          },
+          {
+            "parentId": 5490,
+            "nextId": 5494,
+            "node": {
+              "type": 3,
+              "textContent": "9f74e0b7",
+              "rootId": 2915,
+              "id": 5495
+            }
+          },
+          {
+            "parentId": 5434,
+            "nextId": 5435,
+            "node": {
+              "type": 2,
+              "tagName": "svg",
+              "attributes": {
+                "xmlns": "http://www.w3.org/2000/svg",
+                "width": "24",
+                "height": "24",
+                "viewBox": "0 0 24 24",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                "class": "lucide lucide-play h-12 w-12 text-gray-300 mb-4"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5496
+            }
+          },
+          {
+            "parentId": 5496,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "polygon",
+              "attributes": {
+                "points": "5 3 19 12 5 21 5 3"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 2915,
+              "id": 5497
+            }
+          },
+          {
+            "parentId": 5438,
+            "nextId": 5439,
+            "node": {
+              "type": 3,
+              "textContent": "2",
+              "rootId": 2915,
+              "id": 5498
+            }
+          },
+          {
+            "parentId": 5438,
+            "nextId": 5498,
+            "node": {
+              "type": 3,
+              "textContent": "Recent Sessions (",
+              "rootId": 2915,
+              "id": 5499
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236565915
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "82.3819%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "82.3819%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236565915
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [
+          {
+            "id": 2878,
+            "value": "00:08"
+          }
+        ],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "82.7157%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "82.7157%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236565946
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "83.0506%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "83.0506%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236565978
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "83.3066%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "83.3066%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236566003
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "83.7217%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "83.7217%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236566043
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 2883,
+            "attributes": {
+              "style": {
+                "width": "84.2175%"
+              }
+            }
+          },
+          {
+            "id": 2879,
+            "attributes": {
+              "style": {
+                "left": "84.2175%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236566091
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-26-100Z"
+}

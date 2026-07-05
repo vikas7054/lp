@@ -1,0 +1,661 @@
+{
+  "sessionId": "4b74280a-f968-4fc5-827d-55220869a4ff",
+  "visitorId": "dcb032f4-300d-46fb-aa57-875d421fe846",
+  "timestamp": "2026-07-05T07:29:31.624Z",
+  "url": "https://zp1v56uxy8rdx5ypatb0ockcb9tr6a-oci3-w2lgs8tt--5173--732d25e9.local-credentialless.webcontainer-api.io/",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "screenResolution": "1536x864",
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5691,
+            "attributes": {
+              "style": {
+                "width": "0.361251%"
+              }
+            }
+          },
+          {
+            "id": 5687,
+            "attributes": {
+              "style": {
+                "left": "0.361251%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236571431
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "18.035365297264356px 553.6345565777357px"
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 5986,
+            "id": 6077
+          },
+          {
+            "parentId": 5986,
+            "id": 6075
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 5986,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6079
+            }
+          },
+          {
+            "parentId": 6079,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "244.3",
+                "y": "182.03175240883695",
+                "width": "130",
+                "height": "58.96824759116306",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 244.3,182.03175240883695 h 130 v 58.96824759116306 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6080
+            }
+          },
+          {
+            "parentId": 5986,
+            "nextId": 6079,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6081
+            }
+          },
+          {
+            "parentId": 6081,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "81.3",
+                "y": "233.0043054113677",
+                "width": "130",
+                "height": "7.995694588632281",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 81.3,233.0043054113677 h 130 v 7.995694588632281 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6082
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236571462
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5691,
+            "attributes": {
+              "style": {
+                "width": "0.452608%"
+              }
+            }
+          },
+          {
+            "id": 5687,
+            "attributes": {
+              "style": {
+                "left": "0.452608%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236571463
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "32.75871883832214px 538.9112030366779px"
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 5986,
+            "id": 6081
+          },
+          {
+            "parentId": 5986,
+            "id": 6079
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 5986,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6083
+            }
+          },
+          {
+            "parentId": 6083,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "244.3",
+                "y": "134.7930293437382",
+                "width": "130",
+                "height": "106.2069706562618",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 244.3,134.7930293437382 h 130 v 106.2069706562618 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6084
+            }
+          },
+          {
+            "parentId": 5986,
+            "nextId": 6083,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6085
+            }
+          },
+          {
+            "parentId": 6085,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "81.3",
+                "y": "226.5990548262696",
+                "width": "130",
+                "height": "14.400945173730415",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 81.3,226.5990548262696 h 130 v 14.400945173730415 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6086
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236571503
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5691,
+            "attributes": {
+              "style": {
+                "width": "0.561984%"
+              }
+            }
+          },
+          {
+            "id": 5687,
+            "attributes": {
+              "style": {
+                "left": "0.561984%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236571504
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "51.5592513241582px 520.1106705508419px"
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 5986,
+            "id": 6085
+          },
+          {
+            "parentId": 5986,
+            "id": 6083
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 5986,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6087
+            }
+          },
+          {
+            "parentId": 6087,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "244.3",
+                "y": "95.41466298017522",
+                "width": "130",
+                "height": "145.58533701982478",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 244.3,95.41466298017522 h 130 v 145.58533701982478 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6088
+            }
+          },
+          {
+            "parentId": 5986,
+            "nextId": 6087,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6089
+            }
+          },
+          {
+            "parentId": 6089,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "81.3",
+                "y": "221.25961531934578",
+                "width": "130",
+                "height": "19.74038468065421",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 81.3,221.25961531934578 h 130 v 19.74038468065421 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6090
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236571535
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5691,
+            "attributes": {
+              "style": {
+                "width": "0.647946%"
+              }
+            }
+          },
+          {
+            "id": 5687,
+            "attributes": {
+              "style": {
+                "left": "0.647946%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236571535
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "70.29447740833723px 501.37544446666277px"
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 5986,
+            "id": 6089
+          },
+          {
+            "parentId": 5986,
+            "id": 6087
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 5986,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6091
+            }
+          },
+          {
+            "parentId": 6091,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "244.3",
+                "y": "70.4361276542341",
+                "width": "130",
+                "height": "170.5638723457659",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 244.3,70.4361276542341 h 130 v 170.5638723457659 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6092
+            }
+          },
+          {
+            "parentId": 5986,
+            "nextId": 6091,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6093
+            }
+          },
+          {
+            "parentId": 6093,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "81.3",
+                "y": "217.8726952751504",
+                "width": "130",
+                "height": "23.127304724849616",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 81.3,217.8726952751504 h 130 v 23.127304724849616 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6094
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236571568
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5691,
+            "attributes": {
+              "style": {
+                "width": "0.733988%"
+              }
+            }
+          },
+          {
+            "id": 5687,
+            "attributes": {
+              "style": {
+                "left": "0.733988%"
+              }
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1783236571568
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 5908,
+            "attributes": {
+              "stroke-dasharray": "100.73507784950296px 470.93484402549706px"
+            }
+          }
+        ],
+        "removes": [
+          {
+            "parentId": 5986,
+            "id": 6093
+          },
+          {
+            "parentId": 5986,
+            "id": 6091
+          }
+        ],
+        "adds": [
+          {
+            "parentId": 5986,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6095
+            }
+          },
+          {
+            "parentId": 6095,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "244.3",
+                "y": "45.14049803232311",
+                "width": "130",
+                "height": "195.8595019676769",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 244.3,45.14049803232311 h 130 v 195.8595019676769 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6096
+            }
+          },
+          {
+            "parentId": 5986,
+            "nextId": 6095,
+            "node": {
+              "type": 2,
+              "tagName": "g",
+              "attributes": {
+                "class": "recharts-layer recharts-bar-rectangle"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6097
+            }
+          },
+          {
+            "parentId": 6097,
+            "nextId": null,
+            "node": {
+              "type": 2,
+              "tagName": "path",
+              "attributes": {
+                "x": "81.3",
+                "y": "214.4427793942133",
+                "width": "130",
+                "height": "26.5572206057867",
+                "radius": "0",
+                "fill": "#4f46e5",
+                "class": "recharts-rectangle",
+                "d": "M 81.3,214.4427793942133 h 130 v 26.5572206057867 h -130 Z"
+              },
+              "childNodes": [],
+              "isSVG": true,
+              "rootId": 5723,
+              "id": 6098
+            }
+          }
+        ]
+      },
+      "timestamp": 1783236571608
+    }
+  ],
+  "recordedAt": "2026-07-05T07-29-31-624Z"
+}
